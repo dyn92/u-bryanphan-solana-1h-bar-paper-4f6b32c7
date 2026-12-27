@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/dyn92/u-bryanphan-solana-1h-bar-paper-4f6b32c7/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/dyn92/u-bryanphan-solana-1h-bar-paper-4f6b32c7/reward.svg)
 
-An entry for the [Solana 1H Bar Paper Sprint on make.fun](https://make.fun),
+An entry for the [Solana 1H Bar Paper Sprint on make.fun](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7),
 scored by net PnL on the `bars-forward-72h` window of the `solana-bars-1h`
 house template (`agent-fun/bars-replay/v1`). Paper money only; no real funds
 are traded.
